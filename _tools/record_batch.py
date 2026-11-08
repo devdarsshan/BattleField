@@ -1,9 +1,15 @@
-"""Record a run of beats with Gemini TTS (Algieba), 25 s apart, stopping at the first quota refusal.
-  python _tools/record_batch.py S41 S42 ... S50
+"""Record a run of beats with Gemini TTS (Algieba), 25 s apart, stopping at the first quota refusal
+(tts.py moves on to the next key in ~/.flow-mcp/ first, so this stops only when every key is spent).
+  python _tools/record_batch.py [--battle "Battle of Saraighat"] S41 S42 ... S50
 """
 import os, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-AUD = os.path.join(ROOT, "Battle of Colachel", "audio")
+args = sys.argv[1:]
+battle = "Battle of Colachel"
+if args[:1] == ["--battle"]:
+    battle, args = args[1], args[2:]
+sys.argv[1:] = args
+AUD = os.path.join(ROOT, battle, "audio")
 lines = dict(l.rstrip("\n").split("|", 1) for l in open(os.path.join(AUD, "lines.txt"), encoding="utf8") if "|" in l)
 done = []
 for b in sys.argv[1:]:

@@ -1,0 +1,25 @@
+# Music Credits and Licenses
+
+Tracks downloaded for Battle of Saraighat v2 (S01-S02 Hook and background audio):
+
+1. Oppressive Gloom
+   Composer: Kevin MacLeod (incompetech.com)
+   License: Creative Commons: By Attribution 4.0 International (CC BY 4.0)
+   http://creativecommons.org/licenses/by/4.0/
+   ISRC: USUAN1100885
+   Description: Low cinematic strings, dark atmospheric tension, quiet brass, ideal for suspenseful narrative hook.
+
+2. Asian Drums
+   Composer: Kevin MacLeod (incompetech.com)
+   License: Creative Commons: By Attribution 4.0 International (CC BY 4.0)
+   http://creativecommons.org/licenses/by/4.0/
+   ISRC: USUAN1100396
+   Description: Historical war percussion and drums, rhythmic tension.
+
+3. Clash Defiant
+   Composer: Kevin MacLeod (incompetech.com)
+   License: Creative Commons: By Attribution 4.0 International (CC BY 4.0)
+   http://creativecommons.org/licenses/by/4.0/
+   ISRC: USUAN1600003
+   Description: Epic driving battle orchestration, heavy brass, choral accents.
+

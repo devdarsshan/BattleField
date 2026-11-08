@@ -90,8 +90,17 @@ list what is missing before you call it done. Empty ground, flat walls and froze
 - **Colours:** use `kit.PALETTE` names (sand, grass, frond, thatch, plank, coat_blue, red, gold, ...). Greens and
   sand must match the beach clips; do not invent pale or neon variants. Travancore = red, Dutch = orange on the map
   (blue coats on figures), English = plain red flag ships, other kingdoms = their own colours.
-- **Colour management:** AgX, look "AgX - Medium Low Contrast" (beach) or "AgX - Base Contrast" (map, close scenes).
-  Exposure near 0.
+- **Colour management: rich and lively, the same grade through the whole film** (decided by the user, 2026-10-27:
+  the Saraighat renders were rejected as "dull and dusty, faded"). From Saraighat on, every scene calls the battle's
+  shared look module last (`saraighat_look.apply(scene, mode)`: AgX - Punchy plus a gentle compositor saturation
+  and contrast lift; modes outdoor / rain / map / interior / night differ only slightly). Scenes never set
+  view_transform, look or exposure themselves. Never use "AgX - Medium Low Contrast" or "Base Contrast" again; they
+  caused the faded look in Colachel and the first Saraighat renders.
+  - Haze tints the distance only: cool pale blue (`HAZE_COLOR_DAY`), density at or below `HAZE_MAX_DENSITY`.
+    Never a cream haze or a cream sky over the whole frame.
+  - Side colours must survive the grade: AgX pushes warm reds toward orange, so use a crimson-coral red for the
+    "red" side (e.g. map wash 222, 58, 72) and check it never reads as saffron or orange.
+  - Check every new set against its Flow still for colour as well as layout, and re-check after any light change.
 - **Light:** `colachel_world.scene_base()` for every outdoor scene: warm low sun with long soft shadows, slight haze
   (the bounded haze box, never a world volume). Choose `sun_dir` per scene; never write a new sky or fill light.
 - **Sea:** always the faceted low-poly sea: `colachel_world.make_faceted_sea()` (close scenes) or

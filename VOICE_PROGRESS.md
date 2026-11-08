@@ -15,17 +15,24 @@ Battle of Hydaspes
 <!-- status -->
 | # | Project folder | Beats with text | Recorded | Last recorded | Next beat | Status |
 |---|---|---|---|---|---|---|
-| 1 | Battle of Saraighat | 42 | 21 | S21 | S22 | in progress |
-| 2 | Battle of Hydaspes | 41 | 0 | - | S01 | not started |
+| 1 | Battle of Saraighat | 42 | 42 | S42 | - | complete |
+| 2 | Battle of Hydaspes | 41 | 41 | S41 | - | complete |
 
-Table refreshed 2026-10-28 by `_tools/daily_voice.py` (the .wav files are the truth).
+Table refreshed 2026-11-06 by `_tools/daily_voice.py` (the .wav files are the truth).
 <!-- /status -->
 
 ## Notes
-- Saraighat: S01-S21 recorded on 2026-10-27 (both keys used up); S22-S42 are next. The end-screen line (S43) is not in `lines.txt`: record it only after the Hydaspes video is published; until then the end screen is a silent fade.
+- Saraighat: all 42 beats (S01-S42) recorded as of 2026-10-28. The end-screen line (S43) is not in `lines.txt`: record it only after the Hydaspes video is published; until then the end screen is a silent fade.
 - Hydaspes: 41 beats in `lines.txt`, none recorded yet. Its end-screen line points to the Sivaganga video; same rule as above.
-- `Battle of Saraighat v2/audio/` holds copies of S01-S21 only; copy the new wavs there when v2 grows past S21.
+- `Battle of Saraighat v2/audio/` holds copies of S01-S21 only; copy S22-S42 there when v2 grows past S21 (not yet done).
 - Never use the voice quota for tests.
 
 ## Run log
 - 2026-10-28 16:41 status table refreshed (no recording)
+- 2026-10-28 17:00 Battle of Saraighat: recorded 21 new beat(s); now 42/42 (next -).
+- 2026-10-29 12:24 Battle of Hydaspes: recorded 2 new beat(s); now 2/41 (next S03). Stopped: S03 FAILED: Gemini TTS refused key #2 (429): {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https
+- 2026-11-02 11:41 Battle of Hydaspes: recorded 22 new beat(s); now 24/41 (next S25). Stopped: S25 FAILED: Gemini TTS refused key #2 (429): {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https
+- 2026-11-03 11:25 Battle of Hydaspes: recorded 17 new beat(s); now 41/41 (next -).
+- 2026-11-04 11:14 nothing to record: every project in the queue is complete
+- 2026-11-05 11:14 nothing to record: every project in the queue is complete
+- 2026-11-06 11:14 nothing to record: every project in the queue is complete

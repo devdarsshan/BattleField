@@ -43,22 +43,38 @@ body = json.dumps({
     "generationConfig": {"responseModalities": ["AUDIO"],
                          "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": a.voice}}}},
 }).encode()
-resp, last = None, ""
+def audio_part(resp):
+    """The audio part of a reply, or None when Gemini answered without audio (it sometimes does)."""
+    for c in resp.get("candidates", []):
+        for p in c.get("content", {}).get("parts", []):
+            if p.get("inlineData", {}).get("data"):
+                return p
+    return None
+
+
+part, last = None, ""
 for n, key in enumerate(load_keys(), 1):
     req = urllib.request.Request(
         f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
         data=body, headers={"content-type": "application/json", "x-goog-api-key": key})
-    try:
-        resp = json.load(urllib.request.urlopen(req, timeout=120))
+    for attempt in range(2):                   # one retry when the reply comes back without audio
+        try:
+            resp = json.load(urllib.request.urlopen(req, timeout=120))
+        except urllib.error.HTTPError as e:
+            last = f"Gemini TTS refused key #{n} ({e.code}): {e.read().decode()[:600]}"
+            if e.code != 429:                  # only a quota refusal moves on to the next key
+                sys.exit(last)
+            break
+        part = audio_part(resp)
+        if part:
+            break
+        reason = [c.get("finishReason") for c in resp.get("candidates", [])] or resp.get("promptFeedback")
+        last = f"Gemini TTS returned no audio on key #{n} (finish: {reason})"
+    if part:
         break
-    except urllib.error.HTTPError as e:
-        last = f"Gemini TTS refused key #{n} ({e.code}): {e.read().decode()[:600]}"
-        if e.code != 429:                      # only a quota refusal moves on to the next key
-            sys.exit(last)
-if resp is None:
+if part is None:
     sys.exit(last or "no Gemini key found in ~/.flow-mcp/")
 
-part = next(p for p in resp["candidates"][0]["content"]["parts"] if p.get("inlineData", {}).get("data"))
 mime = part["inlineData"].get("mimeType", "")
 rate = mime.split("rate=")[1].split(";")[0] if "rate=" in mime else "24000"
 raw = os.path.splitext(a.out)[0] + ".pcm"

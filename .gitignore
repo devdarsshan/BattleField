@@ -42,3 +42,13 @@ Colachel_Archive/
 # Shorts work files (re-rendered clips, recovered scenes and wavs)
 Battle of Colachel/shorts/render/
 Battle of Colachel/shorts/out/
+
+# Saraighat: rebuilt by narrows_probe.py; over GitHub's 100 MB limit
+Battle of Saraighat/blender/narrows.blend
+Battle of Saraighat/blender/hook.blend
+Battle of Saraighat/blender/narrows_film.blend
+
+# Saraighat v2: rebuilt by the v2_*_film.py scripts
+Battle of Saraighat v2/blender/*.blend
+Battle of Saraighat v2/blender/.locks/
+_tools/.voice.lock

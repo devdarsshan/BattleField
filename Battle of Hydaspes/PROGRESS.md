@@ -12,7 +12,7 @@ Video 3 in `../_channel-context/Video_Roadmap.md`.
 | Script, with anti-slop passes and a fact check | **Done, approved by the user (2026-10-21)** | `Hydaspes_Script.md` |
 | Beat lines for the voice | Done (41 beats) | `audio/lines.txt` |
 | Shot list (characters, 25 keyframes + thumbnail, sets, new kit parts, 41 beat rows) | **Done** (estimated 12:29) | `Hydaspes_Shot_List.md` |
-| Flow reference stills, Blender build, voice, render, edit, upload | Not started | |
+| Flow reference stills, Blender build, voice, render, edit, upload | Not started; voice recording complete (41/41, excluding end screen S42) via daily quota job | `audio/`, `../VOICE_PROGRESS.md` |
 
 ## Script numbers
 - 41 beats, about 1,450 words. Estimated 12.2 minutes of narration plus the 18 s end screen, about 12.5 minutes (limit 10 to 13).
