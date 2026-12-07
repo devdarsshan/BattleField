@@ -27,28 +27,58 @@ credentials.json
 Thumbs.db
 .DS_Store
 
-# Kaggle bundle (rebuild with make_kaggle_bundle.py)
-_tools/kaggle/bundle/
-_tools/kaggle/*.zip
-_tools/kaggle/local_reference*.png
+# Retired tools (Blender-era, kept on disk only): Kaggle GPU render test, Gemini/Antigravity Blender rounds for Saraighat v2
+_tools/kaggle/
+_tools/agy_blender_round.sh
+_agy/
 
 # Colab / render-test packages are generated, too big for git (GitHub limit 100 MB): rebuild with the scripts in colab/
-Battle of Colachel/colab/*.zip
-Battle of Colachel/colab/rtx4050_*/
-Battle of Colachel/colab/rtx4050_test/
-Battle of Colachel/colab/rtx4050_s*/
+1.Battle of Colachel/colab/*.zip
+1.Battle of Colachel/colab/rtx4050_*/
+1.Battle of Colachel/colab/rtx4050_test/
+1.Battle of Colachel/colab/rtx4050_s*/
 Colachel_Archive/
 
 # Shorts work files (re-rendered clips, recovered scenes and wavs)
-Battle of Colachel/shorts/render/
-Battle of Colachel/shorts/out/
+1.Battle of Colachel/shorts/render/
+1.Battle of Colachel/shorts/out/
 
-# Saraighat: rebuilt by narrows_probe.py; over GitHub's 100 MB limit
-Battle of Saraighat/blender/narrows.blend
-Battle of Saraighat/blender/hook.blend
-Battle of Saraighat/blender/narrows_film.blend
-
-# Saraighat v2: rebuilt by the v2_*_film.py scripts
-Battle of Saraighat v2/blender/*.blend
-Battle of Saraighat v2/blender/.locks/
 _tools/.voice.lock
+
+# Godot import cache
+**/.godot/
+
+# Godot engine binaries (180 MB, kept locally in _tools/godot)
+_tools/godot/
+
+# ---- Keep git lightweight (2026-12-07): text, scripts and Godot code only ----
+# Narration, music and SFX audio (re-recordable; music lives on disk per film)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# Images: Flow stills, review frames, title cards, overlays, thumbnails
+# (regenerable or only needed for an already-published video)
+*.png
+*.jpg
+*.jpeg
+*.webp
+# ...except the ones a project needs to run or that define the look
+!**/godot/textures/*
+!style-refs/**
+!channel-branding/**
+
+# Review frame dumps and agent logs
+**/review/
+*.log
+*.jsonl
+
+# Blender scenes (old pipeline; rebuilt from the .py scripts)
+*.blend
+
+# Sound-effect experiments: keep only the README and scripts
+_sfx_tests/*
+!_sfx_tests/README.md
+!_sfx_tests/scripts/

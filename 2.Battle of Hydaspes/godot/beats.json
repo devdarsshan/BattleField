@@ -1,0 +1,289 @@
+{
+ "S01": {
+  "frames": 365,
+  "wav": 13.81,
+  "set": "river",
+  "off": 0.0,
+  "len": 15.21
+ },
+ "S02": {
+  "frames": 461,
+  "wav": 17.81,
+  "set": "river",
+  "off": 15.21,
+  "len": 19.21
+ },
+ "S03": {
+  "frames": 506,
+  "wav": 19.69,
+  "set": "river",
+  "off": 34.42,
+  "len": 21.08
+ },
+ "S04": {
+  "frames": 481,
+  "wav": 18.65,
+  "set": "river",
+  "off": 55.5,
+  "len": 20.04
+ },
+ "S05": {
+  "frames": 443,
+  "wav": 17.05,
+  "set": "map1",
+  "off": 75.54,
+  "len": 18.46
+ },
+ "S06": {
+  "frames": 468,
+  "wav": 18.09,
+  "set": "taxila",
+  "off": 94.0,
+  "len": 19.5
+ },
+ "S07": {
+  "frames": 467,
+  "wav": 18.05,
+  "set": "map2",
+  "off": 113.5,
+  "len": 19.46
+ },
+ "S08": {
+  "frames": 465,
+  "wav": 17.97,
+  "set": "map2",
+  "off": 132.96,
+  "len": 19.38
+ },
+ "S09": {
+  "frames": 356,
+  "wav": 13.45,
+  "set": "river",
+  "off": 152.33,
+  "len": 14.83
+ },
+ "S10": {
+  "frames": 434,
+  "wav": 16.69,
+  "set": "river",
+  "off": 167.17,
+  "len": 18.08
+ },
+ "S11": {
+  "frames": 297,
+  "wav": 10.97,
+  "set": "river",
+  "off": 185.25,
+  "len": 12.38
+ },
+ "S12": {
+  "frames": 406,
+  "wav": 15.53,
+  "set": "river",
+  "off": 197.63,
+  "len": 16.92
+ },
+ "S13": {
+  "frames": 512,
+  "wav": 19.93,
+  "set": "river",
+  "off": 214.54,
+  "len": 21.33
+ },
+ "S14": {
+  "frames": 508,
+  "wav": 19.77,
+  "set": "crossing",
+  "off": 235.88,
+  "len": 21.17
+ },
+ "S15": {
+  "frames": 371,
+  "wav": 14.05,
+  "set": "crossing",
+  "off": 257.04,
+  "len": 15.46
+ },
+ "S16": {
+  "frames": 381,
+  "wav": 14.49,
+  "set": "crossing",
+  "off": 272.5,
+  "len": 15.88
+ },
+ "S17": {
+  "frames": 339,
+  "wav": 12.73,
+  "set": "field",
+  "off": 288.38,
+  "len": 14.12
+ },
+ "S18": {
+  "frames": 397,
+  "wav": 15.13,
+  "set": "field",
+  "off": 302.5,
+  "len": 16.54
+ },
+ "S19": {
+  "frames": 441,
+  "wav": 16.97,
+  "set": "field",
+  "off": 319.04,
+  "len": 18.38
+ },
+ "S20": {
+  "frames": 529,
+  "wav": 20.65,
+  "set": "field",
+  "off": 337.42,
+  "len": 22.04
+ },
+ "S21": {
+  "frames": 451,
+  "wav": 17.41,
+  "set": "field",
+  "off": 359.46,
+  "len": 18.79
+ },
+ "S22": {
+  "frames": 358,
+  "wav": 13.53,
+  "set": "field",
+  "off": 378.25,
+  "len": 14.92
+ },
+ "S23": {
+  "frames": 387,
+  "wav": 14.73,
+  "set": "field",
+  "off": 393.17,
+  "len": 16.12
+ },
+ "S24": {
+  "frames": 440,
+  "wav": 16.93,
+  "set": "field",
+  "off": 409.29,
+  "len": 18.33
+ },
+ "S25": {
+  "frames": 379,
+  "wav": 14.41,
+  "set": "field",
+  "off": 427.63,
+  "len": 15.79
+ },
+ "S26": {
+  "frames": 355,
+  "wav": 13.37,
+  "set": "field",
+  "off": 443.42,
+  "len": 14.79
+ },
+ "S27": {
+  "frames": 425,
+  "wav": 16.29,
+  "set": "field",
+  "off": 458.21,
+  "len": 17.71
+ },
+ "S28": {
+  "frames": 402,
+  "wav": 15.33,
+  "set": "field",
+  "off": 475.92,
+  "len": 16.75
+ },
+ "S29": {
+  "frames": 499,
+  "wav": 19.41,
+  "set": "field",
+  "off": 492.67,
+  "len": 20.79
+ },
+ "S30": {
+  "frames": 439,
+  "wav": 16.89,
+  "set": "field",
+  "off": 513.46,
+  "len": 18.29
+ },
+ "S31": {
+  "frames": 490,
+  "wav": 19.01,
+  "set": "crossing",
+  "off": 531.75,
+  "len": 20.42
+ },
+ "S32": {
+  "frames": 425,
+  "wav": 16.29,
+  "set": "map2",
+  "off": 552.17,
+  "len": 17.71
+ },
+ "S33": {
+  "frames": 477,
+  "wav": 18.49,
+  "set": "beas",
+  "off": 569.88,
+  "len": 19.88
+ },
+ "S34": {
+  "frames": 501,
+  "wav": 19.49,
+  "set": "beas",
+  "off": 589.75,
+  "len": 20.88
+ },
+ "S35": {
+  "frames": 458,
+  "wav": 17.69,
+  "set": "beas",
+  "off": 610.62,
+  "len": 19.08
+ },
+ "S36": {
+  "frames": 440,
+  "wav": 16.93,
+  "set": "map1",
+  "off": 629.71,
+  "len": 18.33
+ },
+ "S37": {
+  "frames": 446,
+  "wav": 17.17,
+  "set": "table",
+  "off": 648.04,
+  "len": 18.58
+ },
+ "S38": {
+  "frames": 383,
+  "wav": 14.57,
+  "set": "field",
+  "off": 666.63,
+  "len": 15.96
+ },
+ "S39": {
+  "frames": 408,
+  "wav": 15.61,
+  "set": "map2",
+  "off": 682.58,
+  "len": 17.0
+ },
+ "S40": {
+  "frames": 535,
+  "wav": 20.89,
+  "set": "map2",
+  "off": 699.58,
+  "len": 22.29
+ },
+ "S41": {
+  "frames": 368,
+  "wav": 13.93,
+  "set": "river",
+  "off": 721.88,
+  "len": 15.33
+ }
+}

@@ -1,0 +1,17 @@
+# Music credits (Battle of Hydaspes)
+
+Downloaded 2026-11-16 from https://incompetech.com/music/royalty-free/ (mp3). All three are the tracks YouTube lists on
+Battle Analysis's Longewala video.
+
+1. Heroic Age - Kevin MacLeod (incompetech.com) - CC BY 4.0 - used in the hook mix v3
+2. Hitman - Kevin MacLeod (incompetech.com) - CC BY 4.0
+3. Eternal Hope - Kevin MacLeod (incompetech.com) - CC BY 4.0 (very quiet track: mean level about -36 dB)
+
+Licence: Creative Commons Attribution 4.0, http://creativecommons.org/licenses/by/4.0/
+The video description must carry the credit, for each track used:
+  "Heroic Age" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+
+Added 2026-11-18 (copied from Saraighat v3 so this folder no longer depends on it), same licence:
+4. Oppressive Gloom - Kevin MacLeod (incompetech.com) - CC BY 4.0 - ISRC USUAN1100885
+5. Asian Drums - Kevin MacLeod (incompetech.com) - CC BY 4.0 - ISRC USUAN1100396
+6. Clash Defiant - Kevin MacLeod (incompetech.com) - CC BY 4.0 - ISRC USUAN1600003

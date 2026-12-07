@@ -1,1 +1,0 @@
-cd "C:/Users/sdevdarsshan/Desktop/Dev/Devv/BattleField/Battle of Saraighat v2/blender" && "/c/Program Files/Blender Foundation/Blender 5.2/blender.exe" preview_S22-S24_video.blend --python preview_frame_views.py

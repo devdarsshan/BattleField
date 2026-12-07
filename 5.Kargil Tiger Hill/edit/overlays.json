@@ -1,0 +1,490 @@
+{
+  "title_card": "title_card.png",
+  "title_after": "S05",
+  "title_at": 86.57,
+  "title_seconds": 2.0,
+  "overlays": [
+    {
+      "file": "overlays/label_S01_0.png",
+      "t0": 1.0,
+      "t1": 6.0,
+      "kind": "label",
+      "beat": "S01"
+    },
+    {
+      "file": "overlays/callout_S01_0.png",
+      "t0": 12.06,
+      "t1": 16.56,
+      "kind": "callout",
+      "beat": "S01"
+    },
+    {
+      "file": "overlays/plate_S02_0.png",
+      "t0": 21.51,
+      "t1": 26.01,
+      "kind": "plate",
+      "beat": "S02"
+    },
+    {
+      "file": "overlays/callout_S02_1.png",
+      "t0": 27.03,
+      "t1": 31.03,
+      "kind": "callout",
+      "beat": "S02"
+    },
+    {
+      "file": "overlays/callout_S03_2.png",
+      "t0": 42.8,
+      "t1": 46.8,
+      "kind": "callout",
+      "beat": "S03"
+    },
+    {
+      "file": "overlays/callout_S03_3.png",
+      "t0": 49.37,
+      "t1": 52.87,
+      "kind": "callout",
+      "beat": "S03"
+    },
+    {
+      "file": "overlays/label_S05_1.png",
+      "t0": 73.61,
+      "t1": 78.11,
+      "kind": "label",
+      "beat": "S05"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 88.97,
+      "t1": 107.52,
+      "kind": "key",
+      "beat": "S06"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 121.71,
+      "t1": 140.38,
+      "kind": "key",
+      "beat": "S08"
+    },
+    {
+      "file": "overlays/label_S08_2.png",
+      "t0": 127.77,
+      "t1": 132.27,
+      "kind": "label",
+      "beat": "S08"
+    },
+    {
+      "file": "overlays/label_S09_3.png",
+      "t0": 141.98,
+      "t1": 145.98,
+      "kind": "label",
+      "beat": "S09"
+    },
+    {
+      "file": "overlays/callout_S09_4.png",
+      "t0": 150.05,
+      "t1": 153.05,
+      "kind": "callout",
+      "beat": "S09"
+    },
+    {
+      "file": "overlays/callout_S09_5.png",
+      "t0": 154.08,
+      "t1": 157.58,
+      "kind": "callout",
+      "beat": "S09"
+    },
+    {
+      "file": "overlays/plate_S10_1.png",
+      "t0": 158.98,
+      "t1": 163.48,
+      "kind": "plate",
+      "beat": "S10"
+    },
+    {
+      "file": "overlays/callout_S10_6.png",
+      "t0": 170.46,
+      "t1": 174.46,
+      "kind": "callout",
+      "beat": "S10"
+    },
+    {
+      "file": "overlays/quote_S11_0.png",
+      "t0": 177.33,
+      "t1": 180.83,
+      "kind": "callout",
+      "beat": "S11"
+    },
+    {
+      "file": "overlays/quote_S11_1.png",
+      "t0": 181.13,
+      "t1": 185.13,
+      "kind": "callout",
+      "beat": "S11"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 189.99,
+      "t1": 205.26,
+      "kind": "key",
+      "beat": "S12"
+    },
+    {
+      "file": "overlays/label_S12_4.png",
+      "t0": 198.6,
+      "t1": 202.6,
+      "kind": "label",
+      "beat": "S12"
+    },
+    {
+      "file": "overlays/label_S12_5.png",
+      "t0": 203.26,
+      "t1": 207.26,
+      "kind": "label",
+      "beat": "S12"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 224.29,
+      "t1": 240.28,
+      "kind": "key",
+      "beat": "S14"
+    },
+    {
+      "file": "overlays/callout_S14_7.png",
+      "t0": 228.54,
+      "t1": 233.54,
+      "kind": "callout",
+      "beat": "S14"
+    },
+    {
+      "file": "overlays/label_S15_6.png",
+      "t0": 243.39,
+      "t1": 246.89,
+      "kind": "label",
+      "beat": "S15"
+    },
+    {
+      "file": "overlays/plate_S15_2.png",
+      "t0": 254.77,
+      "t1": 258.77,
+      "kind": "plate",
+      "beat": "S15"
+    },
+    {
+      "file": "overlays/label_S16_7.png",
+      "t0": 262.36,
+      "t1": 266.86,
+      "kind": "label",
+      "beat": "S16"
+    },
+    {
+      "file": "overlays/plate_S17_3.png",
+      "t0": 274.83,
+      "t1": 279.33,
+      "kind": "plate",
+      "beat": "S17"
+    },
+    {
+      "file": "overlays/label_S18_8.png",
+      "t0": 292.89,
+      "t1": 296.89,
+      "kind": "label",
+      "beat": "S18"
+    },
+    {
+      "file": "overlays/plate_S18_4.png",
+      "t0": 297.84,
+      "t1": 302.34,
+      "kind": "plate",
+      "beat": "S18"
+    },
+    {
+      "file": "overlays/label_S19_9.png",
+      "t0": 304.72,
+      "t1": 308.72,
+      "kind": "label",
+      "beat": "S19"
+    },
+    {
+      "file": "overlays/quote_S19_2.png",
+      "t0": 312.22,
+      "t1": 316.72,
+      "kind": "callout",
+      "beat": "S19"
+    },
+    {
+      "file": "overlays/label_S20_10.png",
+      "t0": 328.21,
+      "t1": 331.71,
+      "kind": "label",
+      "beat": "S20"
+    },
+    {
+      "file": "overlays/plate_S20_5.png",
+      "t0": 332.01,
+      "t1": 336.01,
+      "kind": "plate",
+      "beat": "S20"
+    },
+    {
+      "file": "overlays/quote_S20_3.png",
+      "t0": 337.85,
+      "t1": 342.35,
+      "kind": "callout",
+      "beat": "S20"
+    },
+    {
+      "file": "overlays/label_S21_11.png",
+      "t0": 346.0,
+      "t1": 350.5,
+      "kind": "label",
+      "beat": "S21"
+    },
+    {
+      "file": "overlays/plate_S23_6.png",
+      "t0": 378.11,
+      "t1": 382.11,
+      "kind": "plate",
+      "beat": "S23"
+    },
+    {
+      "file": "overlays/label_S23_12.png",
+      "t0": 385.52,
+      "t1": 389.52,
+      "kind": "label",
+      "beat": "S23"
+    },
+    {
+      "file": "overlays/plate_S23_7.png",
+      "t0": 389.82,
+      "t1": 393.82,
+      "kind": "plate",
+      "beat": "S23"
+    },
+    {
+      "file": "overlays/callout_S24_8.png",
+      "t0": 396.11,
+      "t1": 399.11,
+      "kind": "callout",
+      "beat": "S24"
+    },
+    {
+      "file": "overlays/callout_S24_9.png",
+      "t0": 399.41,
+      "t1": 402.41,
+      "kind": "callout",
+      "beat": "S24"
+    },
+    {
+      "file": "overlays/callout_S24_10.png",
+      "t0": 404.89,
+      "t1": 408.89,
+      "kind": "callout",
+      "beat": "S24"
+    },
+    {
+      "file": "overlays/label_S25_13.png",
+      "t0": 420.83,
+      "t1": 424.83,
+      "kind": "label",
+      "beat": "S25"
+    },
+    {
+      "file": "overlays/callout_S25_11.png",
+      "t0": 427.91,
+      "t1": 432.41,
+      "kind": "callout",
+      "beat": "S25"
+    },
+    {
+      "file": "overlays/plate_S26_8.png",
+      "t0": 440.94,
+      "t1": 444.94,
+      "kind": "plate",
+      "beat": "S26"
+    },
+    {
+      "file": "overlays/callout_S26_12.png",
+      "t0": 445.48,
+      "t1": 449.98,
+      "kind": "callout",
+      "beat": "S26"
+    },
+    {
+      "file": "overlays/callout_S29_13.png",
+      "t0": 490.64,
+      "t1": 495.14,
+      "kind": "callout",
+      "beat": "S29"
+    },
+    {
+      "file": "overlays/label_S30_14.png",
+      "t0": 511.6,
+      "t1": 515.6,
+      "kind": "label",
+      "beat": "S30"
+    },
+    {
+      "file": "overlays/label_S31_15.png",
+      "t0": 527.54,
+      "t1": 532.04,
+      "kind": "label",
+      "beat": "S31"
+    },
+    {
+      "file": "overlays/plate_S33_9.png",
+      "t0": 554.18,
+      "t1": 558.68,
+      "kind": "plate",
+      "beat": "S33"
+    },
+    {
+      "file": "overlays/label_S34_16.png",
+      "t0": 583.93,
+      "t1": 588.43,
+      "kind": "label",
+      "beat": "S34"
+    },
+    {
+      "file": "overlays/label_S35_17.png",
+      "t0": 590.78,
+      "t1": 594.28,
+      "kind": "label",
+      "beat": "S35"
+    },
+    {
+      "file": "overlays/plate_S35_10.png",
+      "t0": 597.76,
+      "t1": 601.26,
+      "kind": "plate",
+      "beat": "S35"
+    },
+    {
+      "file": "overlays/plate_S35_11.png",
+      "t0": 601.56,
+      "t1": 605.06,
+      "kind": "plate",
+      "beat": "S35"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 603.67,
+      "t1": 622.54,
+      "kind": "key",
+      "beat": "S36"
+    },
+    {
+      "file": "overlays/label_S37_18.png",
+      "t0": 626.88,
+      "t1": 631.38,
+      "kind": "label",
+      "beat": "S37"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 638.45,
+      "t1": 651.04,
+      "kind": "key",
+      "beat": "S38"
+    },
+    {
+      "file": "overlays/label_S38_19.png",
+      "t0": 639.45,
+      "t1": 644.45,
+      "kind": "label",
+      "beat": "S38"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 651.74,
+      "t1": 670.25,
+      "kind": "key",
+      "beat": "S39"
+    },
+    {
+      "file": "overlays/claims_1.png",
+      "t0": 653.9,
+      "t1": 664.18,
+      "kind": "claims",
+      "beat": "S39",
+      "nofade": false,
+      "last": false
+    },
+    {
+      "file": "overlays/claims_2.png",
+      "t0": 664.13,
+      "t1": 668.52,
+      "kind": "claims",
+      "beat": "S39",
+      "nofade": true,
+      "last": false
+    },
+    {
+      "file": "overlays/claims_3.png",
+      "t0": 668.47,
+      "t1": 670.3,
+      "kind": "claims",
+      "beat": "S39",
+      "nofade": true,
+      "last": true
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 670.95,
+      "t1": 690.18,
+      "kind": "key",
+      "beat": "S40"
+    },
+    {
+      "file": "overlays/callout_S40_14.png",
+      "t0": 679.58,
+      "t1": 682.58,
+      "kind": "callout",
+      "beat": "S40"
+    },
+    {
+      "file": "overlays/callout_S40_15.png",
+      "t0": 683.99,
+      "t1": 686.99,
+      "kind": "callout",
+      "beat": "S40"
+    },
+    {
+      "file": "overlays/callout_S40_16.png",
+      "t0": 687.29,
+      "t1": 690.79,
+      "kind": "callout",
+      "beat": "S40"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 690.88,
+      "t1": 709.23,
+      "kind": "key",
+      "beat": "S41"
+    },
+    {
+      "file": "overlays/callout_S41_17.png",
+      "t0": 694.4,
+      "t1": 698.9,
+      "kind": "callout",
+      "beat": "S41"
+    },
+    {
+      "file": "overlays/callout_S42_18.png",
+      "t0": 712.49,
+      "t1": 716.99,
+      "kind": "callout",
+      "beat": "S42"
+    },
+    {
+      "file": "overlays/callout_S42_19.png",
+      "t0": 724.56,
+      "t1": 728.56,
+      "kind": "callout",
+      "beat": "S42"
+    }
+  ]
+}

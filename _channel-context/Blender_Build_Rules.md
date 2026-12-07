@@ -62,7 +62,7 @@ list what is missing before you call it done. Empty ground, flat walls and froze
 
 ## 1. The loop for one beat (do not skip steps)
 
-1. **Claim it.** In `Battle of Colachel/PROGRESS.md`, mark the beat ⏳ with your agent/device name.
+1. **Claim it.** In `1.Battle of Colachel/PROGRESS.md`, mark the beat ⏳ with your agent/device name.
 2. **Read the inputs.** The beat's line in `audio/lines.txt`, its row(s) in `Colachel_Shot_List.md`, and the
    selected Flow reference(s) listed for it in PROGRESS.md (`frames/flow_refs/Kxx_*.jpeg`). If a beat has no
    approved reference yet, stop and ask; do not invent the look.

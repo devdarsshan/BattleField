@@ -15,7 +15,37 @@ the watch time says viewers left almost at once: the opening (a slow beach and a
 - Put the title card and name plates AFTER the hook (about 10-20 s in), or keep the title card under 2 seconds.
 - Write the title and thumbnail text first, then make sure the first 15 seconds delivers exactly what they promise.
 - Check the numbers 2 days after upload: impressions, click-through rate, average view duration; if average view duration is under 30 s, rewrite the opening and re-upload or replace the first minute.
-- Cut a **Short (vertical, 30-50 s) from each strongest beat** for discovery, each with its own hook line and a link to the full video.
+- Make a **Short (vertical, 30-50 s) from each strongest beat** for discovery, each with its own hook line and a link to the full video. **Shorts are re-rendered vertical, never cut from the 16:9 clips** (rule below, 2026-11-24).
+
+**Update 2026-11-16 (4 weeks of data and the competitor analysis, `Competitor_Analysis.md`):** Colachel ended at 67 views from only 286 impressions
+(4.9% click-through, average view 3:25). Retention fell from about 90% to about 25% in the first 45 seconds and then stayed flat to the end. So the
+script body holds viewers; the topic, the packaging and the first 45 seconds do not. Added rules:
+- **Topic first.** Pick a battle with proven demand (`Video_Roadmap.md`). No hook rescues a battle nobody searches for.
+- **Sell it as a 3D battle analysis:** keyword-first title, tactical thumbnail, labels and arrows on screen (sections 6 and 7).
+- **State the odds and the question inside the first 30 seconds**, over a shot of the fight itself. Judge the opening by the retention graph at 0:30 and 1:00, not by average view duration.
+- Shorts are optional: the competitor's growth is all long-form.
+
+## 0a. Shorts: re-render vertical, staged from the Short's own script (decided by the user, 2026-11-24)
+The 16:9 beat clips are **not** reused for Shorts: no crop, no letterbox, no picture centred on a blurred copy of itself (the Colachel, Hydaspes and
+first Uri Shorts did that; it is retired). Every Short is rendered again in Godot at **1080x1920** with its own vertical staging, worked out from
+that Short's script in `Shorts_Plan.md`:
+1. **Write the Short's script first** (opener line N + the beats it uses, trimmed where the plan says). Each segment of the script gets a row in a
+   **vertical staging table** in `Shorts_Plan.md`: what is spoken, what must be in the frame, the vertical camera, and what changes from the long video.
+2. **Decide the changes per segment, from what the words need:**
+   - **Camera:** new keys, never the 16:9 ones. Frame the subject in the middle third, closer than the long shot; turn horizontal moves into vertical
+     ones (tilt, rise, climb) and wide pans into a slow push. Tall subjects (cliffs, ropes, peaks, a column climbing) suit vertical: use the height.
+   - **Staging:** move figures, props and effects into the narrow frame; a 16:9 shot that spreads action left to right is restaged so it stacks top
+     to bottom, or split into two shots. Characters keep their looks and kit.
+   - **Maps:** keep north up and India's side as in the long video, but zoom to the one area the line talks about and stack the labels; never
+     shrink the whole 16:9 map into the frame.
+   - **The opener (N line):** its own picture, chosen for the first-frame hook (motion at second 0).
+   - **Timing:** each segment lasts its own narration (N wav, or the beat wav as trimmed) plus about 1 s; no 10 s minimum.
+3. **Safe zones:** keep the action out of the top 15% (hook text for the first 3 s) and the bottom 25% (captions and the YouTube buttons);
+   the right edge has YouTube's buttons too, so keep faces and key action left of about 85% of the width.
+4. **Overlays are redesigned for vertical** (larger text, stacked labels, cards one per screen), with burned-in captions and the end card.
+5. **Build:** a Short beat is the long beat's set with vertical camera keys (`RES=1080x1920`; the camera keeps height, so set the vertical FOV and keys for the tall frame);
+   check stills first (`--stills`), as for any beat. The sound is the same narration takes and mix.
+6. Same review rule as the long video: stills of every Short segment go to the user before the vertical clips are rendered.
 
 ## 1. The order of work (and who approves what)
 1. Research, `Sources.md`, then the script (anti-slop passes), then the shot list. Script is 10+ minutes; scripts are cut into beats `S01..Snn`.
@@ -72,14 +102,21 @@ flat colours, frozen figures, tile or horizon edges, a camera that shows unbuilt
   times follow the real clip lengths); `make_srt.py` makes subtitles from the narration; `edit_final.py` assembles with fades and **-14 LUFS** loudness (16 Mbps H.264).
 - Check plates on real frames: not over faces. Map labels need the final map frames to place them.
 - Chapters: `chapter_times.py <title-card seconds>`; **the first chapter must be 0:00**, at least 3 chapters, each at least 10 s.
-- No music unless licensed (YouTube Audio Library). The Plassey (next battle) call-to-action stays out until that video exists.
+- **Tactical overlays are part of the edit:** army labels, movement arrows and short callouts on every map and formation shot. They are what makes the video an "analysis".
+- **Add a quiet music bed and sound effects** (cannon, hooves, crowd), licensed only (YouTube Audio Library), kept well under the voice. The competitor uses both and viewers praise them.
+- **Music keeps playing, softly, under the narration** (decided by the user, 2026-11-26, from the Kargil mix). Use mild ducking only, so the music dips a few dB under the voice and never goes silent. In `edit/sound_mix.py` that means `DUCK = "sidechaincompress=threshold=0.06:ratio=2.5:attack=80:release=900:makeup=1"` and the background (music plus effects) at `BG_TARGET = -22` LUFS against the -14 LUFS voice. Never use the old hard duck (background at -27 LUFS). This applies to every long video and every Short. Copy the mixer from Kargil (`5.Kargil Tiger Hill/edit/sound_mix.py`).
+- A next-battle call-to-action stays out until that video exists.
 
 ## 7. Upload (first-video lessons)
 - Phone-verify the channel first (needed for videos over 15 minutes and custom thumbnails; can take a day).
 - Order: upload file -> title/description (paste file `YOUTUBE_PASTE.md`) -> thumbnail -> playlist -> not made for kids -> altered/synthetic content (AI voice: disclose)
   -> tags -> subtitles **Upload file > With timing** (`.srt`) -> end screen over the last 18 s -> Private check on phone -> Public or Schedule -> pinned comment (after public).
-- Make 3 thumbnail text variations from text-free stills (`edit/make_thumbnails.py`); YouTube "Test & compare" can A/B them.
-- Title: search words + hook, under 100 characters. Never claim "first Asian victory over a European power" style overclaims; say disputed points in the narration.
+- **Thumbnail: a tactical view, not a poster.** The battlefield from above, both armies in clear colours and labelled, one or two arrows, the battle name and year in large text.
+  Make 3 variations from text-free stills (`edit/make_thumbnails.py`); YouTube "Test & compare" can A/B them.
+  - **A/B/C must be three different pictures** (different scene, base still, time of day), not one image with three headlines; otherwise the test only measures the text (user, 2026-11-26). Kargil: day plan view (T1), night cliff (K14), summit bunkers (K02).
+  - **Logo over Flow's sparkle mark:** the mark is NOT at a fixed spot. After the 1376x768 -> 1280x720 fit it sat at about (1194, 628) on plain stills and about (1164, 600) on stills made with a reference image. Use `5.Kargil Tiger Hill/edit/make_thumbnail.py` (the current version): it finds the star in each image (known spots first, then a search of the corner), paints it out, and centres the 120 px logo on it. Check a zoomed crop of the corner of every thumbnail before delivering.
+- **Pinned comment:** ask which battle to break down next.
+- Title: `Battle of X (year): How <number contrast or twist>`, optionally `| 3D Battle Analysis`; under 100 characters, no emojis. Never claim "first Asian victory over a European power" style overclaims; say disputed points in the narration.
 
 ## 8. Files and housekeeping
 - Git keeps scripts, docs, small reference images and timing JSONs. Videos, frames, zips and big renders are ignored. Do not leave Blender `.blend1` backups or test renders.

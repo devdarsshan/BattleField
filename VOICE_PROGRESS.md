@@ -7,24 +7,31 @@ Do not edit the table by hand (the job rewrites it). To change the order or add 
 
 ## Queue (one project folder per line, in recording order)
 <!-- queue -->
-Battle of Saraighat
-Battle of Hydaspes
+5.Kargil Tiger Hill
+4.Uri Surgical Strike
+3.Battle of Saraighat v4
+2.Battle of Hydaspes
 <!-- /queue -->
 
 ## Status
 <!-- status -->
 | # | Project folder | Beats with text | Recorded | Last recorded | Next beat | Status |
 |---|---|---|---|---|---|---|
-| 1 | Battle of Saraighat | 42 | 42 | S42 | - | complete |
-| 2 | Battle of Hydaspes | 41 | 41 | S41 | - | complete |
+| 1 | 5.Kargil Tiger Hill | 43 | 43 | S43 | - | complete |
+| 2 | 4.Uri Surgical Strike | 43 | 43 | S43 | - | complete |
+| 3 | 3.Battle of Saraighat v4 | 42 | 42 | S42 | - | complete |
+| 4 | 2.Battle of Hydaspes | 41 | 41 | S41 | - | complete |
 
-Table refreshed 2026-11-06 by `_tools/daily_voice.py` (the .wav files are the truth).
+Table refreshed 2026-12-07 by `_tools/daily_voice.py` (the .wav files are the truth).
 <!-- /status -->
 
 ## Notes
+- Kargil (queued 2026-11-24): script final; 43 beats in `5.Kargil Tiger Hill/audio/lines.txt` (S01-S43), first in the queue because every other project is complete. At 20 requests a day about 3 days. The end-screen line (S44) waits until the next video is chosen. Shorts openers N1-N3 are in `audio/shorts_lines.txt`, outside the daily job: record them by hand once the beats are done (3 requests).
+- Uri: script approved by the user 2026-11-18; 43 beats in `lines.txt` (S01-S43). The end-screen line (S44) is not in `lines.txt` until the next video is chosen. At 20 requests a day it takes about 3 days.
 - Saraighat: all 42 beats (S01-S42) recorded as of 2026-10-28. The end-screen line (S43) is not in `lines.txt`: record it only after the Hydaspes video is published; until then the end screen is a silent fade.
 - Hydaspes: 41 beats in `lines.txt`, none recorded yet. Its end-screen line points to the Sivaganga video; same rule as above.
-- `Battle of Saraighat v2/audio/` holds copies of S01-S21 only; copy S22-S42 there when v2 grows past S21 (not yet done).
+- Saraighat's takes now live in `3.Battle of Saraighat v4/audio/` (copied 2026-11-18; v1-v3 are superseded and may be deleted).
+- Uri Shorts openers: N1-N3 (`4.Uri Surgical Strike/audio/shorts_lines.txt` -> `audio/N1.wav`, `N2.wav`, `N3.wav`) **recorded and complete** 2026-11-24 (by hand at the user's request, Algieba, 3 requests). They are outside the daily job's table, which counts only `lines.txt` beats.
 - Never use the voice quota for tests.
 
 ## Run log
@@ -36,3 +43,27 @@ Table refreshed 2026-11-06 by `_tools/daily_voice.py` (the .wav files are the tr
 - 2026-11-04 11:14 nothing to record: every project in the queue is complete
 - 2026-11-05 11:14 nothing to record: every project in the queue is complete
 - 2026-11-06 11:14 nothing to record: every project in the queue is complete
+- 2026-11-10 10:20 nothing to record: every project in the queue is complete
+- 2026-11-10 11:14 nothing to record: every project in the queue is complete
+- 2026-11-11 11:14 nothing to record: every project in the queue is complete
+- 2026-11-12 11:14 nothing to record: every project in the queue is complete
+- 2026-11-13 11:14 nothing to record: every project in the queue is complete
+- 2026-11-16 11:14 nothing to record: every project in the queue is complete
+- 2026-11-17 11:14 nothing to record: every project in the queue is complete
+- 2026-11-18 10:34 nothing to record: every project in the queue is complete
+- 2026-11-18 10:59 nothing to record: every project in the queue is complete
+- 2026-11-18 11:14 nothing to record: every project in the queue is complete
+- 2026-11-18 15:30 4.Uri Surgical Strike: recorded 26 new beat(s); now 26/43 (next S27). Stopped: S27 FAILED: Gemini TTS refused key #2 (429): {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https
+- 2026-11-19 11:17 4.Uri Surgical Strike: recorded 6 new beat(s); now 32/43 (next S33). Stopped: S33 FAILED: Gemini TTS refused key #2 (429): {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https
+- 2026-11-20 11:20 4.Uri Surgical Strike: recorded 11 new beat(s); now 43/43 (next -).
+- 2026-11-24 10:18 4.Uri Surgical Strike Shorts: recorded N1, N2, N3 (by hand, at the user's request); Shorts openers complete.
+- 2026-11-24 11:14 nothing to record: every project in the queue is complete
+- 2026-11-24 12:13 5.Kargil Tiger Hill: recorded 22 new beat(s); now 22/43 (next S23). Stopped: S23 FAILED: Gemini TTS refused key #2 (429): {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https
+- 2026-11-25 11:27 5.Kargil Tiger Hill: recorded 21 new beat(s); now 43/43 (next -).
+- 2026-11-26 11:14 nothing to record: every project in the queue is complete
+- 2026-11-27 11:14 nothing to record: every project in the queue is complete
+- 2026-11-30 11:14 nothing to record: every project in the queue is complete
+- 2026-12-01 11:14 nothing to record: every project in the queue is complete
+- 2026-12-02 11:13 nothing to record: every project in the queue is complete
+- 2026-12-03 11:14 nothing to record: every project in the queue is complete
+- 2026-12-07 18:21 nothing to record: every project in the queue is complete

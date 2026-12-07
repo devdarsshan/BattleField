@@ -1,0 +1,83 @@
+{
+ "V1a": {
+  "src": "S01",
+  "set": "line",
+  "narration": "N1",
+  "wav": 12.65,
+  "len": 14.05,
+  "frames": 337,
+  "off": 0.0
+ },
+ "V1b": {
+  "src": "S20",
+  "set": "village",
+  "narration": "S20",
+  "wav": 17.17,
+  "len": 18.57,
+  "frames": 446,
+  "off": 313.79
+ },
+ "V1c": {
+  "src": "S21",
+  "set": "village",
+  "narration": "S21",
+  "wav": 15.01,
+  "len": 16.41,
+  "frames": 394,
+  "off": 332.36
+ },
+ "V2a": {
+  "src": "S26",
+  "set": "line",
+  "narration": "N2",
+  "wav": 13.61,
+  "len": 15.01,
+  "frames": 360,
+  "off": 414.33
+ },
+ "V2b": {
+  "src": "S28",
+  "set": "line",
+  "narration": "S28",
+  "wav": 11.41,
+  "len": 12.81,
+  "frames": 307,
+  "off": 441.75
+ },
+ "V2c": {
+  "src": "S29",
+  "set": "line",
+  "narration": "S29",
+  "wav": 14.13,
+  "len": 15.53,
+  "frames": 373,
+  "off": 454.56
+ },
+ "V3a": {
+  "src": "S25",
+  "set": "line",
+  "narration": "N3",
+  "wav": 13.69,
+  "len": 15.09,
+  "frames": 362,
+  "off": 396.88
+ },
+ "V3b": {
+  "src": "S35",
+  "set": "map",
+  "narration": "S35",
+  "wav": 14.45,
+  "len": 15.85,
+  "frames": 380,
+  "off": 555.14
+ },
+ "V3c": {
+  "src": "S36",
+  "set": "map",
+  "narration": "S36",
+  "wav": 15.73,
+  "len": 17.13,
+  "frames": 411,
+  "off": 570.99
+ }
+}

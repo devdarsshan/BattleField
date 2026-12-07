@@ -1,73 +1,113 @@
 # Video Roadmap: which battle comes next
 
-Built 2026-10-21 from the user's list of 15 candidates, plus extra battles found in research. Scored against `Growth_and_Scripting_Insights.md` (proven idea, relatability, conflict arc, open-loop hook, brand fit) and checked against YouTube search results the same day.
+Re-scored 2026-11-16 after the competitor analysis (`Competitor_Analysis.md`). The first version (2026-10-21) doubled the score for "Gap", which rewarded obscure battles. The evidence since then says the opposite: fame drives views.
 
-**Lesson from video 1:** Colachel got 23 views and about 15 s per view in its first 2 days. The topic had little proven demand in English long-form, and the opening did not hook. So the order below puts **proven demand with little English long-form competition** first, and every script still has to follow the 15-second hook rule.
+## 2026-11-18: next video is a recent operation (Uri)
+With two videos out at about 100 views each, the user chose to try a recent military operation next: **the Uri surgical strike (2016)**, in `4.Uri Surgical Strike/` (`Sources.md` done). Saraighat v4 is paused.
+
+Demand for recent operations, from YouTube search on 2026-11-18 (IN region, long videos in the top results, scored with the same formula as below):
+
+| Operation | Year | Search views | Biggest single videos | Demand | Gap | Reach | Story | Safety | Build | **Total** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Uri surgical strike** (chosen) | 2016 | 15.5M | Mighty Monk 5.2M (talk and footage); no 3D tactical breakdown in the top results | 5 | 5 | 4 | 5 | 3 | 1 | **33** |
+| **Galwan clash** | 2020 | 28M (mostly broad India-China explainers; clash-only videos about 4M) | HD Ravi 1.3M; Defence Squad 835K (5 months) | 5 | 4 | 4 | 5 | 3 | 3 | **34** |
+| Operation Cactus (Maldives) | 1988 | 4.7M | Mighty Monk 1.4M; The War Index 856K (7 months) | 5 | 4 | 2 | 5 | 5 | 1 | **32** |
+| Balakot (Op Bandar) | 2019 | 23M | Unacademy 5.2M; animated 2.3M | 5 | 3 | 4 | 4 | 2 | 1 | **29** |
+| Operation Sindoor | 2025 | 27M | Dhruv Rathee 11.5M; AiTelly 3M; "in 3D" 851K | 5 | 2 | 5 | 4 | 1 | 1 | **28** |
+| Operation Trident (Karachi) | 1971 | 4.5M | Prudentia Tech 1.6M; Operations Room 1.3M | 5 | 3 | 2 | 4 | 4 | 1 | **29** |
+
+**After Uri: Kargil, told through Tiger Hill** (chosen by the user 2026-11-18; folder `5.Kargil Tiger Hill/`, with sources, script and shot list drafted, no voice yet). Re-scored with Uri's modern kit counted: Demand 5 ("Kargil War" about 50M on the top long videos; WarVerse's 2D video 875K in 4 weeks), Gap 3, Reach 5, Story 5, Safety 3, Build 4 (reuses the Uri soldier, terrain, bunkers and night light) = **35**, above Galwan once Uri's kit exists. Galwan moves to third.
+
+Why Uri over Galwan, which scores one point higher: the user picked Uri. It has the strongest single-video demand after Sindoor, a clean revenge arc, and a small-unit night raid that the diorama look shows well. Galwan is the natural next one (melee with no firearms, river and ridge, close to the existing foot-soldier and river kit). Uri's modern kit (rifles, rocket launchers, bunkers, night) also serves Kargil, Rezang La and the Batch B battles.
+
+What the research showed about this lane:
+- **Old wars were not the problem.** Battle Analysis gets 600-800K on 1526 and 1971 battles in the same look. Our gap is impressions and the first 45 seconds (see `Competitor_Analysis.md`). Recent topics follow the same rule: fame plus packaging.
+- **Breaking news belongs to AiTelly** (2M subscribers, 3D explainers within days: Maduro raid 9.7M, Spiderweb 4.7M, Fordow 3.9M, pager attack 4M, Sindoor 3M). With a one-to-two-week pipeline, pick operations whose story is settled.
+- **The English modern-India lane is live:** The War Index gets 400-900K per video (591K in 13 days for the 1999 Atlantique shoot-down); WarVerse's 2D Kargil video got 873K in 4 weeks. Many 2D-animation clones still get 2-10K, so packaging decides it.
+- **Do not cover ongoing wars** (the US-Iran war of 2026 included): facts change daily and the facts rule cannot be met.
+- Advertiser guidelines: several sources report YouTube's January 2026 update allows full ads on non-graphic, educational conflict coverage. Check the official page before relying on it.
+
+## What changed and why
+- **Colachel (video 1):** 67 views in 4 weeks, 286 impressions, 4.9% click-through, average view 3:25 of 18:09. YouTube barely showed it. The best Colachel video from any channel has 31K views, so the ceiling was low from the start.
+- **Battle Analysis** (same low-poly 3D style, English, started 5 Oct 2026) reached about 2.15M views in 6 weeks on battles every Indian student knows: First Panipat 835K, Longewala 597K, Plassey 294K, Basantar 240K, Haldighati 154K. Its least famous battle (Nathu La) is its weakest: 14K in 5 days.
+- **Obscure battles fail even in the same format.** A clone channel uploaded Pollilur (9 views), Saraighat (5) and Assaye (6). Historical Battles India has 66 subscribers after 26 videos on lesser-known medieval battles.
+- **So Demand now counts three times and Gap once.**
 
 ## How each battle is scored
-Each factor is scored 0-5. **Total = Demand×2 + Gap×2 + Reach + Story + Safety + Build** (max 40). Ties go to higher Reach.
+Each factor is 0-5. **Total = Demand×3 + Gap + Reach + Story + Safety + Build** (max 40).
 
 | Factor | What it measures |
 |---|---|
-| **Demand** | Proven views on YouTube: long-form videos and Shorts, in any language |
-| **Gap** | Room for a new channel: few strong English long-form videos, no big channel owning it (0 = saturated, or HistoryBattles3D / Epic History already did it in 3D) |
-| **Reach** | Appeal to both the US and India |
+| **Demand** | Views of the top long videos (4+ min) on a YouTube search for the battle, any language. 5 = 3M+ in total or several 1M+ videos; 4 = 1-3M; 3 = 300K-1M; 2 = 100-300K; 1 = under 100K |
+| **Gap** | Room for us: no recent English 3D or animated breakdown. 0 = Battle Analysis covered it in the last 6 months |
+| **Reach** | How widely the battle is known across India (school history, films), plus a point if the US or UK knows it too |
 | **Story** | Strength of the conflict arc: underdog, betrayal, twist, comeback |
 | **Safety** | Low political or communal risk in comments (5 = safe) |
-| **Build** | How well it fits the low-poly diorama style and reuses `colachel_kit.py` (18th-century Europeans, ships, coast, forts) |
+| **Build** | How much of the existing kit it reuses (5 = in production now; 1 = needs a whole new modern kit) |
+
+Two hard rules sit on top of the score:
+1. **Stay in the Indian-history lane for the first 10 videos.** Switching audience resets discovery. Non-Indian battles are parked however well they score.
+2. **Do not repeat a battle Battle Analysis covered in the last 6 months.** We would be one more clone. Revisit once we have our own audience.
 
 ## The order
 
-| # | Battle | Year | Status | Demand | Gap | Reach | Story | Safety | Build | **Total** | Working title |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **Colachel** | 1741 | ✅ **Completed** | 2 | 5 | 2 | 5 | 5 | 5 | 30 | (published) |
-| 2 | **Saraighat** | 1671 | ✍️ **Script + shot list done** | 4 | 5 | 3 | 5 | 3 | 4 | **33** | The Sick General Who Stopped the Mughal Empire on a River 🛶⚔️ |
-| 3 | **Hydaspes** (Alexander vs Porus) ➕ | 326 BCE | ✍️ **Script + shot list done** | 5 | 4 | 5 | 5 | 2 | 2 | **32** | Did Porus Really Beat Alexander the Great? 🐘⚔️ |
-| 4 | **Sivaganga** (Velu Nachiyar) ➕ | 1780 | Queued | 3 | 5 | 3 | 5 | 4 | 4 | **32** | The Widowed Queen Who Took Back Her Kingdom 👑🔥 |
-| 5 | **Pollilur** | 1780 | Queued | 3 | 5 | 3 | 5 | 2 | 5 | **31** | The Rockets That Crushed a British Army in India 🚀💥 |
-| 6 | **Plassey** | 1757 | Queued | 4 | 2 | 3 | 5 | 5 | 5 | **30** | The Battle Britain Won With a Bribe 💰⚔️ |
-| 7 | **Myeongnyang** (13 ships vs 133) ➕ | 1597 | Queued | 2 | 5 | 2 | 5 | 5 | 4 | **30** | 13 Ships vs 133: Admiral Yi's Impossible Battle ⚓🔥 |
-| 8 | **Assaye** | 1803 | Queued | 2 | 4 | 3 | 4 | 5 | 5 | **29** | Wellington's Bloodiest Battle Wasn't Waterloo 🐘💥 |
-| 9 | **Pratapgad** | 1659 | Queued | 5 | 4 | 2 | 5 | 1 | 3 | **29** | The Meeting That Turned Into an Ambush 🐅🗡️ |
-| 10 | **Talikota** | 1565 | Queued | 4 | 4 | 2 | 5 | 2 | 3 | **28** | How India's Richest Empire Fell in One Battle 🏛️🔥 |
-| 11 | **Isandlwana + Rorke's Drift** ➕ | 1879 | Later | 5 | 2 | 2 | 5 | 4 | 3 | **28** | (two-part story) |
-| 12 | **Saragarhi** ➕ | 1897 | Later | 5 | 1 | 3 | 5 | 4 | 3 | **27** | (crowded; needs a new angle) |
-| 13 | **Thermopylae** | 480 BCE | Parked | 5 | 0 | 4 | 5 | 5 | 2 | **26** | |
-| 14 | **Rezang La** ➕ | 1962 | Later | 4 | 3 | 2 | 5 | 4 | 1 | **26** | |
-| 15 | **Longewala** ➕ | 1971 | Later | 5 | 3 | 2 | 4 | 3 | 1 | **26** | |
-| 16 | **Third Panipat** | 1761 | Later | 4 | 2 | 2 | 5 | 3 | 3 | **25** | |
-| 17 | **Agincourt** | 1415 | Parked | 5 | 0 | 2 | 5 | 5 | 2 | **24** | |
-| 18 | **Gaugamela** | 331 BCE | Parked | 4 | 1 | 3 | 3 | 5 | 2 | **23** | (better as a prequel to Hydaspes) |
-| 19 | **Hastings** | 1066 | Parked | 5 | 0 | 2 | 4 | 5 | 2 | **23** | |
-| 20 | **Vasai** (Bassein) | 1739 | Parked | 1 | 3 | 2 | 3 | 4 | 5 | **22** | |
-| 21 | **Haldighati** | 1576 | Parked | 5 | 1 | 2 | 4 | 1 | 3 | **22** | |
-| 22 | **Adyar** | 1746 | Parked | 1 | 3 | 1 | 3 | 5 | 4 | **21** | |
-| 23 | **Buxar** | 1764 | Parked | 2 | 2 | 1 | 2 | 5 | 5 | **21** | |
+Demand figures were read from YouTube search on 2026-11-16 (total views of the long videos in the top results).
 
-➕ = not on the original list, added from research. Titles are drafts: check each against the facts once `Sources.md` is written, and hedge any disputed numbers in the narration.
+| # | Battle | Year | Status | Search views | Demand | Gap | Reach | Story | Safety | Build | **Total** |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | Colachel | 1741 | ✅ Published | 72K | 1 | 5 | 2 | 5 | 5 | 5 | 25 |
+| 1 | **Saraighat** | 1671 | ⏸️ Paused again 2026-11-18 for Uri (v4 rebuild; script and all 42 voice beats done) | 750K | 3 | 4 | 3 | 5 | 3 | 5 | **29** |
+| 2 | **Hydaspes** (Alexander vs Porus) | 326 BCE | 🎬 **In production** since 2026-11-16 (hook pilot built) | 3.5M | 5 | 4 | 5 | 5 | 2 | 2 | **33** |
+| 3 | **Khanwa** (Babur vs Rana Sanga) | 1527 | Queued | 4.9M | 5 | 4 | 3 | 4 | 2 | 3 | **31** |
+| 4 | **Tarain** (Prithviraj vs Ghori, both battles) | 1191-92 | Queued | 4.2M | 5 | 3 | 3 | 5 | 2 | 3 | **31** |
+| 5 | **Saragarhi** (21 vs 10,000) | 1897 | Queued | 24.6M | 5 | 2 | 4 | 5 | 4 | 2 | **32** |
+| 6 | **Rezang La** | 1962 | Queued | 3.8M | 5 | 3 | 3 | 5 | 4 | 1 | **31** |
+| 7 | **Kohima** (the tennis court) | 1944 | Queued | 3.2M | 5 | 2 | 4 | 5 | 5 | 1 | **32** |
+| 8 | **Asal Uttar** (graveyard of Pattons) | 1965 | Queued | 8.7M | 5 | 3 | 3 | 5 | 3 | 1 | **30** |
+| 9 | **Umberkhind** (Shivaji's ambush in the pass) | 1661 | Queued | 2.3M | 4 | 5 | 2 | 5 | 3 | 3 | **30** |
+| 10 | **Talikota** | 1565 | Queued | 1.9M | 4 | 4 | 3 | 5 | 2 | 3 | **29** |
+| 11 | **Karnal** (Nadir Shah takes Delhi) | 1739 | Later | about 1.5M | 4 | 3 | 3 | 5 | 3 | 3 | **29** |
+| 12 | **Kargil: Tiger Hill** | 1999 | 📝 Next after Uri (sources, script, shot list drafted 2026-11-18) | 18.9M | 5 | 3 | 3 | 4 | 3 | 1 | **29** |
+| 13 | **Siachen** (Operation Meghdoot) | 1984 | Later | 19.1M | 5 | 3 | 3 | 4 | 3 | 1 | **29** |
+| 14 | **Pawankhind** (Baji Prabhu's last stand) | 1660 | Later | 2.1M | 4 | 4 | 2 | 5 | 3 | 3 | **29** |
+| 15 | **Sivaganga** (Velu Nachiyar) | 1780 | Later | 3.6M, almost all Tamil | 3 | 5 | 2 | 5 | 4 | 4 | **29** |
+| 16 | **Pratapgad** | 1659 | Later | 1.8M, mostly Marathi | 4 | 4 | 3 | 5 | 1 | 3 | **28** |
+| 17 | **Second Panipat** (Hemu vs Akbar) | 1556 | Later | about 2M | 4 | 2 | 3 | 4 | 2 | 3 | **26** |
+| 18 | **Assaye** | 1803 | Later | 123K | 2 | 4 | 2 | 4 | 5 | 5 | **26** |
+| 19 | **Pollilur** | 1780 | Later | 95K | 1 | 5 | 2 | 5 | 2 | 5 | **22** |
+
+The order follows the score, with two exceptions. Saraighat stays first because its script, voice and half its assets exist. Khanwa and Tarain go ahead of the higher-scoring modern battles because they reuse the Hydaspes kit (cavalry, elephants, cannon), and Khanwa is time-sensitive (see below).
 
 ## Batches
-- **Batch A (next 4): Saraighat, Hydaspes, Sivaganga, Pollilur.** Strongest demand-to-competition ratio. Two are Indian victories over Europeans (the Colachel theme), and one is the strongest US + India crossover topic.
-- **Batch B: Plassey, Myeongnyang, Assaye, Pratapgad.** Proven stories. Plassey and Assaye reuse almost the whole Colachel kit. Pratapgad has huge demand but high communal risk, so it waits until the channel has some audience.
-- **Batch C: Talikota, Isandlwana + Rorke's Drift, Saragarhi, Rezang La / Longewala.** Bigger demand but more competition, or a jump to modern armour that needs a new kit.
-- **Parked:** Thermopylae, Hastings, Agincourt and Gaugamela are owned by channels with 1-37M views, and HistoryBattles3D already has 3D videos of Hastings (2.07M) and Agincourt (3.35M). Vasai, Adyar and Buxar have little story demand outside exam-prep channels. Haldighati is crowded and politically heated.
+- **Batch A (pre-modern kit): Saraighat, Hydaspes, Khanwa, Tarain.** One kit of cavalry, elephants, infantry blocks and early cannon serves the last three.
+- **Batch B (needs a modern kit: rifles, guns, tanks, mountains): Saragarhi, Rezang La, Kohima, Asal Uttar.** The highest demand on the list. Build the kit once and use it four times. Decide on the kit before starting Saragarhi.
+- **Batch C: Umberkhind, Talikota, Karnal, Pawankhind.** Strong regional demand with almost no English coverage (Umberkhind's best English video has 138K against 1M in Marathi).
 
-## Why each top pick
-- **Saraighat 1671.** Shorts on Lachit Borphukan reach 1.7M-2.8M, but the best English long-form is about 180K, with no big channel. In July 2026 the Assam CM announced a Hindi Lachit biopic, so search interest should rise. Arc: a sick commander, an imperial army, and a river-boat battle on the Brahmaputra; a moving-water diorama makes a strong hook visual. Risk: told as Ahom vs Mughal, keep it about the river and the man, not religion.
-- **Hydaspes 326 BCE.** The biggest US + India crossover topic. English long-form is old (BazBattles 1.65M, 9 years; Kings and Generals ~500K, 3 years), while Shorts reach 8.2M ("it's all a lie"). Open-loop hook: "who really won?" Most historians credit Alexander with the battle, and Porus kept his kingdom. Telling it honestly will draw comments both ways; hedge it, and cite sources. Needs new assets: phalanx, elephants, a river in a storm.
-- **Sivaganga 1780 (Velu Nachiyar).** Tamil videos reach 1M+ long-form and an 8.2M Short, but English coverage is close to empty (the biggest about 52K). A woman lead, years in exile, and taking her kingdom back with Hyder Ali's help, against the Nawab of Arcot and Company troops. Same era and south-India setting as Colachel. Kuyili's suicide attack on the armoury is debated, so hedge it ("Tradition says…").
-- **Pollilur 1780.** The biggest gap found. English long-form tops out in the tens of thousands (Tiger of Mysore channel 7K-77K depending on the search region; Kings and Generals covers it only inside a broader Tipu video at 228K), while a "rockets against the British" Short has 1.6M. Hook: a rocket hits the ammunition carts. Reuses the Colachel kit (redcoats, cannon, camp). Risk: Tipu is politically polarising in India; keep to the battle, not the man's legacy.
+## Why each Batch A pick
+- **Saraighat 1671.** Weakest demand in the batch (750K, plus Shorts at 1.7-2.8M), but it is nearly paid for. Package it as a 3D battle analysis (see the rules below), keep it to 10-13 minutes, and treat its result as the test of the new packaging on a mid-demand topic.
+- **Hydaspes 326 BCE.** The one true India and US crossover. English long-form is old (BazBattles 1.7M, 9 years; Kings and Generals 506K, 4 years). The "who really won?" question drives comments. Hedge it and cite sources.
+- **Khanwa 1527.** The direct sequel to Battle Analysis's biggest video, and viewers asked for it in their comments (37 likes on the request). They have not made it yet. The best existing video is 4 years old (2.2M). If they publish it first, move Khanwa to "Later". Risk: Rana Sanga is politically charged; keep to the battlefield.
+- **Tarain 1191-92.** A win and then a loss a year later gives a ready conflict arc. HistoryMarche's two videos are 6 years old (591K and 494K). Same communal care as Khanwa.
+
+## Parked
+| Battle | Why |
+|---|---|
+| First Panipat, Plassey, Longewala, Haldighati, Basantar, Nathu La, Third Panipat | Battle Analysis covered them in Oct-Nov 2026 |
+| Myeongnyang, Thermopylae, Agincourt, Hastings, Gaugamela, Isandlwana | Outside the Indian lane; large channels own them. New US-topic 3D channels are getting 0-140 views |
+| Chamkaur (25.7M) | Showing the Sikh Gurus on screen is not acceptable to many Sikhs |
+| Bhima Koregaon (4.8M) | Caste-political; comment risk too high |
+| Chittorgarh sieges, Haji Pir | Possible later; check demand and risk again first |
+| Vasai, Adyar, Buxar | Little story demand outside exam-prep channels |
 
 ## Rules carried into every video
-1. Cut a 45-60 s Short from each long video (`make_short.py`). For Indian topics most of the demand is in Shorts.
-2. Titles that win use a **number contrast** ("13 vs 133", "21 vs 10,000") or a **myth-buster** ("Did Porus really…"). Use only numbers that hold up in `Sources.md`.
-3. Before writing each script, do the competitor breakdown of its top 3 videos (Growth file, section 11.6), starting from the videos named above.
-4. Re-score the next batch after each upload, using its 48-hour numbers from `PROGRESS.md`.
+1. **Title leads with the search term:** `Battle of X (year): How <number contrast or twist>`, optionally ending `| 3D Battle Analysis`. No emojis; none of the winning titles in this niche use them. Use only numbers that hold up in `Sources.md`.
+2. **Thumbnail is a tactical view:** the battlefield from above, both armies in clear colours and labelled, one or two arrows, the battle name and year in large text. Not a cinematic poster.
+3. **10 to 13 minutes.** The competitor's range is 8-16.
+4. **Open inside the decisive moment** with the odds stated in the first 30 seconds, then go back.
+5. Before each script, do the competitor breakdown of the top 3 videos on that battle (Growth file, section 11.6), and check that Battle Analysis has not just covered it.
+6. A Short per video is optional. Battle Analysis's Shorts get 600-900 views; its growth is all long-form.
+7. Re-score after each upload, using the video's impressions, click-through rate and retention from Studio.
 
 ## Research notes
-View counts were read from YouTube search pages on 2026-10-21 (US and IN regions; rounded as YouTube shows them; top ~20-30 results only, so some videos may be missing). Film and anniversary triggers:
-- Lachit biopic announcement: [Organiser, 18 Jul 2026](https://organiser.org/2026/07/18/370532/bharat/assam-cm-himanta-biswa-sarma-announces-hindi-film-on-ahom-hero-bir-lachit-barphukan-aditya-dhar-in-talks-to-direct/)
-- *Raja Shivaji* (Pratapgad) release and Netflix: [The Week](https://www.theweek.in/news/entertainment/2026/06/26/raja-shivaji-netflix-ott-release.html)
-- *Border 2* set at Longewala: [Digit](https://www.digit.in/news/entertainment/border-2-ott-release-date-platform-storyline-cast-and-more.html/amp/)
-- Haldighati 450th anniversary: [Organiser](https://organiser.org/2026/06/17/358555/bharat/450th-anniversary-of-battle-of-haldighati-symbol-of-victory-over-invading-mughals/)
-- Tipu film controversies: [Deccan Herald](https://www.deccanherald.com/india/karnataka/bjp-minister-drops-plan-to-make-film-on-tipu-killers-1201996.html)
+- Demand numbers come from one YouTube search per battle on 2026-11-16 (IN region, top results only, rounded). They mix languages and sometimes include broader videos (a whole-war documentary), so treat them as a ranking, not a forecast.
+- Film and anniversary triggers from the first version still apply: [Lachit biopic](https://organiser.org/2026/07/18/370532/bharat/assam-cm-himanta-biswa-sarma-announces-hindi-film-on-ahom-hero-bir-lachit-barphukan-aditya-dhar-in-talks-to-direct/), [*Raja Shivaji*](https://www.theweek.in/news/entertainment/2026/06/26/raja-shivaji-netflix-ott-release.html) (Pratapgad, Umberkhind, Pawankhind), [*Border 2*](https://www.digit.in/news/entertainment/border-2-ott-release-date-platform-storyline-cast-and-more.html/amp/) (1971 battles).

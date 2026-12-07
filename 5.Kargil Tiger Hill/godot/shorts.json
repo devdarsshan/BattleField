@@ -1,0 +1,92 @@
+{
+ "V1a": {
+  "src": "S27",
+  "set": "tiger",
+  "narration": "N1",
+  "trim": 0.0,
+  "wav": 15.41,
+  "len": 16.81,
+  "frames": 403,
+  "off": 451.82
+ },
+ "V1b": {
+  "src": "S29",
+  "set": "tiger",
+  "narration": "S29",
+  "trim": 0.0,
+  "wav": 18.17,
+  "len": 19.57,
+  "frames": 470,
+  "off": 483.76
+ },
+ "V1c": {
+  "src": "S42",
+  "set": "tiger",
+  "narration": "S42",
+  "trim": 2.55,
+  "wav": 15.82,
+  "len": 17.22,
+  "frames": 413,
+  "off": 707.53
+ },
+ "V2a": {
+  "src": "S31",
+  "set": "tiger",
+  "narration": "N2",
+  "trim": 0.0,
+  "wav": 11.69,
+  "len": 13.09,
+  "frames": 314,
+  "off": 518.66
+ },
+ "V2b": {
+  "src": "S33",
+  "set": "tiger",
+  "narration": "S33",
+  "trim": 0.0,
+  "wav": 18.17,
+  "len": 19.57,
+  "frames": 470,
+  "off": 545.48
+ },
+ "V2c": {
+  "src": "S34",
+  "set": "tiger",
+  "narration": "S34",
+  "trim": 0.0,
+  "wav": 21.33,
+  "len": 22.73,
+  "frames": 546,
+  "off": 565.05
+ },
+ "V3a": {
+  "src": "S17",
+  "set": "ridge",
+  "narration": "N3",
+  "trim": 0.0,
+  "wav": 11.93,
+  "len": 13.33,
+  "frames": 320,
+  "off": 270.08
+ },
+ "V3b": {
+  "src": "S18",
+  "set": "ridge",
+  "narration": "S18",
+  "trim": 0.0,
+  "wav": 14.49,
+  "len": 15.89,
+  "frames": 381,
+  "off": 285.77
+ },
+ "V3c": {
+  "src": "S19",
+  "set": "ridge",
+  "narration": "S19",
+  "trim": 0.0,
+  "wav": 19.77,
+  "len": 21.17,
+  "frames": 508,
+  "off": 301.66
+ }
+}

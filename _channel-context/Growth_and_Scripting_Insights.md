@@ -5,6 +5,8 @@ Source: three "start a channel from scratch and go viral" videos by Jack Craig (
 2. **Street Dog Salon**: AI pet-grooming Shorts in the style of the "Brazen" channel, 24-hour challenge.
 3. **Isa's channel**: a beginner repurposing viral videos with "value-add editing" (Nile Blue clips), 7-day challenge, monetized on day 19.
 
+**Read section 12 first.** It holds what our own niche showed on 2026-11-16 and overrides the Shorts-based advice above it where they differ (emojis in titles, the US and India audience, Shorts as the main discovery path).
+
 **Caveat for BattleField:** all three examples are **Shorts** (40-60 s). Our videos are **10-13 minute long-form** history. The *principles* (idea selection, structure, hook, retention, packaging, upload rhythm) carry over. The numbers (swipe rate, 3-second rule, 1-3 s clips, upload gaps) are Shorts-specific. Each section below is marked **[Applies]** or **[Shorts only]** where it matters.
 
 ---
@@ -210,3 +212,20 @@ Useful patterns observed:
 10. **Let each video run** before publishing the next; keep the next one ready. Don't pivot after one weak upload.
 11. After each upload, log in `PROGRESS.md`: views at 24 h / 48 h / 7 days, average percentage viewed, first-3-seconds / swipe-through, comments, and what we'd change. Feed this back into the next script.
 12. Reuse what worked: if a structure produced high retention, keep it for the next battle and only change the topic.
+
+---
+
+## 12. What our own niche showed (2026-11-16)
+
+Source: `Competitor_Analysis.md` (Battle Analysis, its clones, and our Colachel numbers from Studio). These are long-form, same-niche findings, so they outrank the Shorts examples above.
+
+1. **The topic decides the ceiling.** Battle Analysis got 150K-835K on famous Indian battles and 14K on its least famous one. Colachel got 286 impressions. Score demand first (`Video_Roadmap.md`).
+2. **The format alone is not enough.** At least eight channels copied "3D Battle Analysis" and sit at 0-140 views. Topic, packaging and consistency all have to be right.
+3. **Audience: English-speaking India first.** Replace "US and India" in the checklist with "a viewer in India who remembers the name from school". The US comes through crossover topics only.
+4. **Titles: search term first, then the hook. No emojis.** `Battle of X (year): How <number contrast or twist>`. This replaces the "two emojis" advice in sections 2, 6 and 11.
+5. **Thumbnails promise analysis:** top-down battlefield, labelled armies, arrows, name and year in large text.
+6. **Openings:** the fight itself on screen, the odds in numbers and the open question within 30 seconds. Our retention graph lost about 70% of viewers in 45 seconds and then held flat, so the first minute is where the work goes.
+7. **What viewers praise:** "no fluff, no fake history, just pure analysis", and clear visual explanation. Our sourced, hedged style fits this; keep it and say less about ourselves.
+8. **Comments name the next topics.** Requests under their videos: Khanwa, Second Panipat, Rezang La, Asal Uttar (Abdul Hamid), Chhamb, Colachel. Pin our own "which battle next?" comment.
+9. **Long-form drives growth here, not Shorts.** Their Shorts get 600-900 views.
+10. **Cadence wins.** One video a week for six weeks built their channel. Ship on a fixed rhythm; do not rebuild the pipeline between videos.

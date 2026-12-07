@@ -1,0 +1,356 @@
+{
+  "title_card": "title_card.png",
+  "title_after": "S04",
+  "title_at": 65.52,
+  "title_seconds": 2.0,
+  "overlays": [
+    {
+      "file": "overlays/label_S01_0.png",
+      "t0": 1.0,
+      "t1": 6.0,
+      "kind": "label",
+      "beat": "S01"
+    },
+    {
+      "file": "overlays/plate_S02.png",
+      "t0": 20.91,
+      "t1": 24.91,
+      "kind": "plate",
+      "beat": "S02"
+    },
+    {
+      "file": "overlays/callout_S02_0.png",
+      "t0": 25.02,
+      "t1": 29.52,
+      "kind": "callout",
+      "beat": "S02"
+    },
+    {
+      "file": "overlays/callout_S03_1.png",
+      "t0": 34.53,
+      "t1": 38.53,
+      "kind": "callout",
+      "beat": "S03"
+    },
+    {
+      "file": "overlays/callout_S03_2.png",
+      "t0": 46.64,
+      "t1": 50.14,
+      "kind": "callout",
+      "beat": "S03"
+    },
+    {
+      "file": "overlays/callout_S04_3.png",
+      "t0": 50.98,
+      "t1": 55.48,
+      "kind": "callout",
+      "beat": "S04"
+    },
+    {
+      "file": "overlays/label_S05_1.png",
+      "t0": 68.52,
+      "t1": 73.02,
+      "kind": "label",
+      "beat": "S05"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 86.41,
+      "t1": 104.4,
+      "kind": "key",
+      "beat": "S06"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 105.1,
+      "t1": 119.69,
+      "kind": "key",
+      "beat": "S07"
+    },
+    {
+      "file": "overlays/label_S08_2.png",
+      "t0": 120.79,
+      "t1": 125.29,
+      "kind": "label",
+      "beat": "S08"
+    },
+    {
+      "file": "overlays/label_S09_3.png",
+      "t0": 137.56,
+      "t1": 141.56,
+      "kind": "label",
+      "beat": "S09"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 186.67,
+      "t1": 204.78,
+      "kind": "key",
+      "beat": "S12"
+    },
+    {
+      "file": "overlays/label_S12_4.png",
+      "t0": 193.68,
+      "t1": 197.68,
+      "kind": "label",
+      "beat": "S12"
+    },
+    {
+      "file": "overlays/quote_S12.png",
+      "t0": 202.82,
+      "t1": 207.82,
+      "kind": "callout",
+      "beat": "S12"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 205.48,
+      "t1": 221.19,
+      "kind": "key",
+      "beat": "S13"
+    },
+    {
+      "file": "overlays/plate_S13.png",
+      "t0": 213.16,
+      "t1": 217.16,
+      "kind": "plate",
+      "beat": "S13"
+    },
+    {
+      "file": "overlays/key_myanmar.png",
+      "t0": 221.89,
+      "t1": 238.48,
+      "kind": "key",
+      "beat": "S14"
+    },
+    {
+      "file": "overlays/label_S14_5.png",
+      "t0": 229.96,
+      "t1": 234.46,
+      "kind": "label",
+      "beat": "S14"
+    },
+    {
+      "file": "overlays/label_S14_6.png",
+      "t0": 234.76,
+      "t1": 238.76,
+      "kind": "label",
+      "beat": "S14"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 239.18,
+      "t1": 253.09,
+      "kind": "key",
+      "beat": "S15"
+    },
+    {
+      "file": "overlays/label_S16_7.png",
+      "t0": 254.39,
+      "t1": 258.89,
+      "kind": "label",
+      "beat": "S16"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 284.01,
+      "t1": 299.8,
+      "kind": "key",
+      "beat": "S18"
+    },
+    {
+      "file": "overlays/label_S18_8.png",
+      "t0": 285.37,
+      "t1": 288.87,
+      "kind": "label",
+      "beat": "S18"
+    },
+    {
+      "file": "overlays/label_S18_9.png",
+      "t0": 289.17,
+      "t1": 292.67,
+      "kind": "label",
+      "beat": "S18"
+    },
+    {
+      "file": "overlays/label_S20_10.png",
+      "t0": 316.79,
+      "t1": 319.79,
+      "kind": "label",
+      "beat": "S20"
+    },
+    {
+      "file": "overlays/plate_S20.png",
+      "t0": 322.29,
+      "t1": 326.29,
+      "kind": "plate",
+      "beat": "S20"
+    },
+    {
+      "file": "overlays/label_S22_11.png",
+      "t0": 351.77,
+      "t1": 355.77,
+      "kind": "label",
+      "beat": "S22"
+    },
+    {
+      "file": "overlays/label_S24_12.png",
+      "t0": 383.13,
+      "t1": 387.13,
+      "kind": "label",
+      "beat": "S24"
+    },
+    {
+      "file": "overlays/label_S28_13.png",
+      "t0": 444.75,
+      "t1": 448.25,
+      "kind": "label",
+      "beat": "S28"
+    },
+    {
+      "file": "overlays/label_S30_14.png",
+      "t0": 473.09,
+      "t1": 476.59,
+      "kind": "label",
+      "beat": "S30"
+    },
+    {
+      "file": "overlays/plate_S30.png",
+      "t0": 476.89,
+      "t1": 481.39,
+      "kind": "plate",
+      "beat": "S30"
+    },
+    {
+      "file": "overlays/quote_S31.png",
+      "t0": 492.37,
+      "t1": 498.37,
+      "kind": "callout",
+      "beat": "S31"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 507.27,
+      "t1": 526.54,
+      "kind": "key",
+      "beat": "S32"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 527.24,
+      "t1": 543.03,
+      "kind": "key",
+      "beat": "S33"
+    },
+    {
+      "file": "overlays/plate_S33.png",
+      "t0": 538.44,
+      "t1": 542.44,
+      "kind": "plate",
+      "beat": "S33"
+    },
+    {
+      "file": "overlays/quote_S33.png",
+      "t0": 541.07,
+      "t1": 545.07,
+      "kind": "callout",
+      "beat": "S33"
+    },
+    {
+      "file": "overlays/label_S34_15.png",
+      "t0": 544.33,
+      "t1": 548.83,
+      "kind": "label",
+      "beat": "S34"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 557.54,
+      "t1": 572.69,
+      "kind": "key",
+      "beat": "S35"
+    },
+    {
+      "file": "overlays/claims_1.png",
+      "t0": 565.39,
+      "t1": 570.87,
+      "kind": "claims",
+      "beat": "S35",
+      "nofade": false
+    },
+    {
+      "file": "overlays/claims_2.png",
+      "t0": 570.82,
+      "t1": 581.68,
+      "kind": "claims",
+      "beat": "S35",
+      "nofade": true
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 573.39,
+      "t1": 589.82,
+      "kind": "key",
+      "beat": "S36"
+    },
+    {
+      "file": "overlays/claims_3.png",
+      "t0": 581.63,
+      "t1": 586.15,
+      "kind": "claims",
+      "beat": "S36",
+      "nofade": true
+    },
+    {
+      "file": "overlays/claims_4.png",
+      "t0": 586.1,
+      "t1": 588.68,
+      "kind": "claims",
+      "beat": "S36",
+      "nofade": true
+    },
+    {
+      "file": "overlays/claims_5.png",
+      "t0": 588.63,
+      "t1": 589.87,
+      "kind": "claims",
+      "beat": "S36",
+      "nofade": true
+    },
+    {
+      "file": "overlays/quote_S39.png",
+      "t0": 626.71,
+      "t1": 631.21,
+      "kind": "callout",
+      "beat": "S39"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 660.56,
+      "t1": 677.75,
+      "kind": "key",
+      "beat": "S41"
+    },
+    {
+      "file": "overlays/label_S41_16.png",
+      "t0": 664.75,
+      "t1": 669.25,
+      "kind": "label",
+      "beat": "S41"
+    },
+    {
+      "file": "overlays/label_S41_17.png",
+      "t0": 672.01,
+      "t1": 675.51,
+      "kind": "label",
+      "beat": "S41"
+    },
+    {
+      "file": "overlays/key_kashmir.png",
+      "t0": 678.45,
+      "t1": 692.0,
+      "kind": "key",
+      "beat": "S42"
+    }
+  ]
+}

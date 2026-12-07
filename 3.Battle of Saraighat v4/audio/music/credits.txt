@@ -1,0 +1,15 @@
+# Music credits (Battle of Saraighat v4)
+
+Six Kevin MacLeod tracks (incompetech.com), all Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).
+1-3 were downloaded for Saraighat v2; 4-6 for Hydaspes on 2026-11-16 (the three tracks Battle Analysis lists on its Longewala video).
+
+1. Oppressive Gloom - ISRC USUAN1100885 - low strings, dark tension (hook)
+2. Asian Drums     - ISRC USUAN1100396 - war percussion
+3. Clash Defiant   - ISRC USUAN1600003 - driving battle orchestra
+4. Heroic Age
+5. Hitman
+6. Eternal Hope    - very quiet (mean level about -36 dB)
+
+The video description must credit every track used, for example:
+  "Heroic Age" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+Sound effects in ../sfx/ are Freesound CC0 (credits.txt there).
