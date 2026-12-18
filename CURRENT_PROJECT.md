@@ -1,5 +1,7 @@
 # Current project
 
+**From 2026-12-07 the channel is Shorts-first** (the user's decision after `_channel-context/Shorts_vs_Long_Analysis_2026-12-07.md`). The plan, steps and log are in **`_channel-context/Shorts_First_Plan.md`**. Next up: the Kargil Param Vir Chakra Shorts in `6.Kargil PVC Shorts/`. Everything below is the long-video history.
+
 **Project being worked on now: the Uri Surgical Strike (2016)** (from 2026-11-18; the user chose a recent operation after two videos stayed near 100 views; see `_channel-context/Video_Roadmap.md`)
 
 | | |

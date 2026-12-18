@@ -1,0 +1,7 @@
+# Voice for this folder, read by _tools/record_batch.py (the daily job). Lines starting with # are ignored.
+# voice: any Gemini TTS voice (Algieba is the channel voice).
+# style: delivery instruction; leave it commented out for the calm documentary default.
+# tempo: speed-up after recording, pitch kept (1 = as recorded). Free to change later from audio/raw/.
+voice=Algieba
+# style=Brisk, energetic documentary narrator for a 50-second short. Steady fast pace, short pauses only at full stops.
+tempo=1.2
